@@ -1,0 +1,11 @@
+# Tulkit ja kääntäjät
+Ohjelmointikielet voidaan karkeasti jakaa kahteen pääryhmään: tulkkeja käännettäviin ohjelmointikieliin. 
+Python ja javaScript ovat tyyppiesimerkkejä tulkkia käyttävistä ohjelmointikielistä. Ohjelman ajamiseen (run) tarvitaan
+käyttöjärjestelmään asennettava tulkki (interpreter), joka muuttaa ohjelmakoodia rivi-riviltä konekieliseen muotoon. Esim. Pythonia
+varten tarvitaan erillinen Python-tulkki, jotta ohjelma toimii käyttäjän koneessa. JavaScript taas tulee tietokoneeseen selaimen mukana.
+Peruskäyttäjän kannalta ongel,aksi saattaa muodostua tulkin asennus. Esimerkiksi Python-kielessä on useita eri versioita, jotka eivät ole aina keskenään 100% yhteensopivia.
+
+Ongelman ratkaisemiseksi on kehitetty useita ohjelmointikieliä, joissa kääntäjä (compiler) muuttaa koko ohjelman suoraan konekieleksi, jolloin käyttäjän pitää asentaa pelkästään sovellus. Kun sovellukselle rakennetaan vielä oma asennusohjelma, tavallisen käyttäjän on helppoa asentaa sovellus omalle koneelleen. Windows- ja Mac-alustoille tehdään yleensä graafinen asennusohjelma. Linux-alustalla taas suositaan perinteistä komentoriviltä suoritettavaa asennusta. Huonona puolena on se, että ohjelmat pitää kääntää erikseen eri käyttäjörjestelmille ja prosessorityypeille. 
+
+2000-luvun alussa yleistyi ajatus alustariippumattomuudesta. Ratkaisuksi kehitettiin virtuaalikoneet, kuten VMWare, VirtualBox tai HyperV. Niiden ongelmana taas on se, että virtuaalikoneessa (guest, Virtual Machine, VM) on aina koko käyttöjärjestelmä, joka tuhlaa isäntäkoneen (Host) resursseja. Nykyaikaisin ratkaisu on ns. kontainersaatio, jossa sovellus (application) ja kaikki sen riippuvuudet (dependencies), kuten tulkit pakataan yhdessä käyttöjärjestelmän 
+ytimen kanssa kontiksi (container). Tärkeimmän konttialustat ovat Docker ja Kubernetes. 
