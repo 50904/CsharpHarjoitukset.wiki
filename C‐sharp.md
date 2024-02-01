@@ -137,28 +137,3 @@ sukunimi = "Jäynä";
 ika = 32;
 Näkyvyys
 Muuttujaa voidaan käyttää sen näkyvyysalueella (scope). Näkyvyyttä säädellään pääasiassa ohjelman lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (name space) joiden avulla muuttujia voidaan suojata tahattomalta ylikirjoittamiselta. Seuraavissa esimerkissä on tärkeimmät lohkomääritykset ja saantimääreet.
-
-Pages 4
-Find a page…
-[Home](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki)
-[C‐sharp](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp)
-[C#](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#c)
-[Yksinkertaiset tietotyypit](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#yksinkertaiset-tietotyypit)
-[Rakenteelliset tietotyypit](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#rakenteelliset-tietotyypit)
-[Luokka](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#luokka)
-[Muuttujat](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#muuttujat)
-[Näkyvyys](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/C%E2%80%90sharp#n%C3%A4kyvyys)
-[Ohjelmointikielet](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/Ohjelmointikielet)
-[Sovelluskehitys](https://github.com/TiViOpetus/CsharpHarjoitukset/wiki/Sovelluskehitys)
-Clone this wiki locally
-https://github.com/TiViOpetus/CsharpHarjoitukset.wiki.git
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
